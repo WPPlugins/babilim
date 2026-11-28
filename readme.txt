@@ -4,7 +4,7 @@ Tags: translation, language pack, automatic translation, localization, i18n
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.2.1
+Stable tag: 2.2.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -112,6 +112,9 @@ Paddle Privacy Policy: https://www.paddle.com/legal/privacy
 
 == Changelog ==
 
+= 2.2.2 =
+* The translation editor now opens large plugins such as WooCommerce on sites with a 256 MB memory limit.
+
 = 2.2.1 =
 * Saving drafts on large plugins no longer holds up other Babilim tasks.
 * Safer Loco Translate imports with many files.
@@ -129,14 +132,12 @@ Paddle Privacy Policy: https://www.paddle.com/legal/privacy
 * After an update your changes move to the new version; changed originals wait under "Needs review".
 * New name: Babilim – Auto Translation & Language Packs.
 
-= 2.0.0 =
-* New: edit any plugin or theme translation under Babilim > Edit translations.
-* Your changes are checked before saving and stay in place through updates.
-* The editor works without enabling the Babilim service.
-
 Older versions are listed in changelog.txt.
 
 == Upgrade Notice ==
+
+= 2.2.2 =
+Improves memory use when editing translations for large plugins and themes. No action needed.
 
 = 2.2.1 =
 Performance and reliability fixes. No action needed.
